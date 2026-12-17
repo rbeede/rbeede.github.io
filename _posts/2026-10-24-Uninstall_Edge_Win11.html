@@ -22,3 +22,11 @@ icacls "C:\Windows\System32\IntegratedServicesRegionPolicySet.json" /grant Admin
   <li>Add or Remove Programs</li>
   <li>The Uninstall option for Microsoft Edge will now be enabled</li>
 </ul>
+
+<h4>Bonus - Microsoft Bing</h4>
+
+After the above json change you will notice that Microsoft Bing does not present an Uninstall in "Installed apps", but you can remove it with an admin powershell:
+
+<pre>
+Get-AppxPackage *Bing* | Remove-AppxPackage
+</pre>
